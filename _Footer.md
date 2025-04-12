@@ -1,7 +1,12 @@
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/b490f4c2-68ba-46bf-b31e-232ac65ec5c7" />
+<img width="915" alt="image" src="https://github.com/user-attachments/assets/8fbc0699-920e-4f02-a787-ec39da5468fb" />
 
 ### 전장 화면 구성
-1. 
+1. 본진 체력바
+2. 본진 이미지
+3. 소환 버튼
+4. 조작 버튼
+* 조작 방식 선택에 의해 출력
+
 
 ### 기본 규칙
 1. 전투 승패 조건
@@ -12,9 +17,14 @@
 * 소환 슬롯에서 유닛 선택 → 자원 소비 → 본진 앞에 소환
 * 유닛은 자동으로 전진 및 공격 (AI 제어)
 
-3. 전장 진행
+3. 자원 게이지
+*  
+
+4. 전장 진행
 * 아군 유닛과 적 유닛이 충돌 시 자동 교전
 * 좌우 스크롤 지원(수동 조작)
+
+
 
 ### 전투 플로우
 1. 전투 시작 → 전장 진입
